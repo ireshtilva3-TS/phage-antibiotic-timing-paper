@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "phagetiming: stochastic and semi-analytic models of phage-antibiotic dosing order and timing"
+type: software
+version: 1.2.2
+doi: 10.5281/zenodo.24658169
+date-released: 2026-12-07
+authors:
+  - family-names: Tilva
+    given-names: Iresh
+    orcid: "https://orcid.org/0009-0002-6547-9377"
+license: MIT
+repository-code: "https://github.com/ireshtilva3-TS/phage-timing-model"
+keywords:
+  - bacteriophage
+  - phage therapy
+  - antibiotic timing
+  - stochastic simulation
+  - birth-death process

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phage-survey"
+dynamic = ["version"]
+description = "Simulator A (survey simulator) and analysis steps for the phage-antibiotic timing paper"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Iresh Tilva" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.22", "scipy>=1.9", "pandas>=1.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.dynamic]
+version = { attr = "phage_survey.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

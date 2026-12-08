@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phagetiming"
+dynamic = ["version"]
+description = "Stochastic and semi-analytic models of phage-antibiotic dosing order and timing"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Iresh Tilva" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.22", "scipy>=1.9"]
+keywords = ["bacteriophage", "phage therapy", "antibiotic", "stochastic simulation", "tau-leaping", "birth-death process"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Intended Audience :: Science/Research",
+]
+
+[project.scripts]
+phagetiming = "phagetiming.cli:main"
+
+[project.optional-dependencies]
+fast = ["numba>=0.56"]
+test = ["pytest>=7", "numba>=0.56"]
+examples = ["matplotlib>=3.5", "numba>=0.56"]
+
+[tool.setuptools.dynamic]
+version = { attr = "phagetiming.__version__" }
+
+[tool.setuptools.package-data]
+phagetiming = ["py.typed"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

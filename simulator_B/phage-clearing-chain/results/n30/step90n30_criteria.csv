@@ -1,0 +1,8 @@
+criterion,P,outcome,brier,note
+Q0,0.85,PASS,0.022500000000000006,sim5t=sim5 True; designed wells and B0 cleared True; seeds True; failed tails 0.0000 (limit 0.02); informative cells 25 (need >= 15)
+P1,0.5,PASS,0.25,mean |D| over 25 informative cells = 0.0110 (limit 0.02)
+P2,0.5,PASS,0.25,0 informative cells with |z| > 3 (limit 2): []
+P3,0.5,PASS,0.25,mean D (signed) = +0.0025 (limit |0.01|)
+P4,0.7,PASS,0.09000000000000002,mean within-cell AUC 0.828 over 25 qualifying informative cells (need >= 8 cells and >= 0.80)
+E1,0.6,PASS,0.16000000000000003,mean |ybar - p_C| over 25 informative cells = 0.0205 (limit 0.04)
+E2,0.5,PASS,0.25,max |ybar - p_C| = 0.0793 (limit 0.12)

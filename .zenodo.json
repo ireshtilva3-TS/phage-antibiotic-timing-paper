@@ -1,0 +1,14 @@
+{
+  "title": "Code and data for: When to add the antibiotic after phage: mechanisms, a control-time rule and a calculable clearing probability in stochastic models",
+  "upload_type": "software",
+  "description": "Reproducibility repository for a computational-only study of phage-antibiotic timing in two stochastic simulators of one four-type model (Simulator A, a survey simulator with 350 parameter sets; Simulator B, a T4/E. coli-type reference simulator with an extinction law and a clearing-probability chain). Contains packaged and tested code, the parameter sets, verification scripts, archived notebook listings, the manuscript, and a pre-specified test of the extinction law rebuilt for Simulator A with its pre-specification and results. There is no laboratory data and no claim of biological validity.",
+  "creators": [
+    {"name": "Tilva, Iresh", "orcid": "0009-0002-6547-9377", "affiliation": "Independent researcher, Ahmedabad, India"}
+  ],
+  "license": "MIT",
+  "keywords": ["bacteriophage", "phage therapy", "antibiotic timing", "stochastic simulation", "tau-leaping", "extinction probability"],
+  "related_identifiers": [
+    {"relation": "isSupplementTo", "identifier": "https://github.com/ireshtilva3-TS/phage-antibiotic-timing-paper", "scheme": "url"},
+    {"relation": "isDerivedFrom", "identifier": "10.5281/zenodo.24658169", "scheme": "doi"}
+  ]
+}

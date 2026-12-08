@@ -1,0 +1,57 @@
+quantity,recomputed,paper,status
+N29 cells (all),48,48,PASS
+N29 informative cells,26,26,PASS
+"N29 rule C: mean |diff|, informative cells",0.0158500911226492,0.0159,PASS
+"N29 rule C: max |diff|, all 48 cells",0.0660994833606317,0.0661,PASS
+"N29 Gaussian draws only: mean |diff|, informative",0.04367851544039378,0.044,PASS
+"N29 log-normal draws only: mean |diff|, informative",0.013254395090633116,0.0133,PASS
+N30 informative cells,25,25,PASS
+N30 mean |E|,0.02054971428571424,0.0205,PASS
+N30 max |E|,0.0793428571428571,0.0793,PASS
+N30 mean |D|,0.010973849446272473,0.011,PASS
+N30 cells with |z| > 3,0,0,PASS
+N30 mean within-cell AUC,0.8280863664116214,0.828,PASS
+"N30 Brier, per-well probabilities",0.0863506054942742,0.0864,PASS
+"N30 Brier, cell-mean probability",0.1497597164765174,0.1498,PASS
+N30 criteria passed (of 7),7,7,PASS
+N32 informative cells,28,28,PASS
+N32 mean |E|,0.0300357309836469,0.03,PASS
+N32 max |E|,0.0681597706461242,0.0682,PASS
+N32 mean |D|,0.012877417031745482,0.0129,PASS
+N32 cells with |z| > 3,2,2,PASS
+N32 mean within-cell AUC,0.9016682295758905,0.902,PASS
+N32 mean E (signed),-0.0019215680222069505,-0.0019,PASS
+N32 criteria passed (of 9),9,9,PASS
+"N30 worst cell (condition, delay h)","25, 3.55","cond. 25, 3.55 h",PASS
+"N32 worst cell (condition, delay h)","40, 1.35","cond. 40, 1.35 h",PASS
+N31 column of Table 6,per-cell table not archived,printed run summary,NOT CHECKABLE
+link test fresh: cells,2800,2800,PASS
+link test fresh C1 mean |law - simulated|,0.057761332287349185,0.058,PASS
+link test fresh C2 share within 0.15,0.8907142857142857,0.891,PASS
+link test fresh C3 coverage,0.8653571428571428,0.865,PASS
+"link test fresh C4 Brier, law",0.06323104029884723,0.063,PASS
+"link test fresh C4 Brier, per-delay pooled mean",0.20716576052295915,0.207,PASS
+link test fresh mean signed error (law - simulated),-0.050634086597561107,-0.051,PASS
+link test fresh C5 informative sets,179,179,PASS
+link test fresh C5 regret of the law-ranked delay,0.0712290502793296,0.071,PASS
+link test fresh C5 regret of the best fixed delay,0.23044692737430167,0.23,PASS
+link test fresh share of sets with zero regret,0.8100558659217877,0.81,PASS
+link test fresh share of sets with regret <= 0.10,0.8379888268156425,0.84,PASS
+link test fresh sets with regret >= 0.5,13,13,PASS
+link test fresh best fixed minus law regret,0.15921787709497207,0.159,PASS
+link test fresh verdicts as in summary (C1-C6 met count),5,5,PASS
+link test original: cells,2800,2800,PASS
+link test original C1 mean |law - simulated|,0.057169994523678117,0.057,PASS
+link test original C2 share within 0.15,0.905,0.905,PASS
+link test original C3 coverage,0.8828571428571429,0.883,PASS
+"link test original C4 Brier, law",0.06359854124790995,0.064,PASS
+"link test original C4 Brier, per-delay pooled mean",0.20952562579719386,0.21,PASS
+link test original mean signed error (law - simulated),-0.04949528073729482,-0.05,PASS
+link test original C5 informative sets,172,172,PASS
+link test original C5 regret of the law-ranked delay,0.03379360465116279,0.034,PASS
+link test original C5 regret of the best fixed delay,0.2311046511627907,0.231,PASS
+link test original share of sets with zero regret,0.8837209302325582,0.88,PASS
+link test original share of sets with regret <= 0.10,0.9127906976744186,0.91,PASS
+link test original sets with regret >= 0.5,5,5,PASS
+link test original verdicts as in summary (C1-C6 met count),6,6,PASS
+"link test C6 class agreement (fresh 0.766, original 0.814)",taken from audit5_summary.json (needs the Simulator A classifier),Table 7,NOT RECOMPUTED

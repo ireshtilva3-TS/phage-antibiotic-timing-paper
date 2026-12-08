@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+.DS_Store
+# simulation caches and full-size outputs are regenerated, not versioned
+phage_cache/
+results/survey/
+results/survey_smoke/
+results/audits/*.csv
+results/audits/*.npz
+!results/audits/audit5_cells.csv
+.ipynb_checkpoints/
+
+# scratch outputs of smoke/full reruns
+preregistered_*.txt

@@ -1,0 +1,10 @@
+criterion,P,outcome,brier,note
+Q0,0.8,PASS,0.03999999999999998,sim5t=sim5 True; designed wells and B0 cleared True; closure checks True; seeds True; failed tails 0.0000 (limit 0.02); informative cells 28 (need >= 15)
+S1,0.65,PASS,0.12249999999999998,"27 of 27 main cells have simulated clearing in [0.05, 0.95] (need >= 70%)"
+S2,0.6,PASS,0.16000000000000003,"6 of 6 control cells (chain predicted about 0 or 1) have |ybar - p_C| <= 0.10 (need all but at most 1, and at least 4 controls)"
+E1,0.5,PASS,0.25,mean |ybar - p_C| over 28 informative cells = 0.0300 (limit 0.05)
+E2,0.45,PASS,0.30250000000000005,max |ybar - p_C| = 0.0682 (limit 0.15)
+E3,0.55,PASS,0.20249999999999996,mean E (signed) = -0.0019 (limit |0.03|)
+T1,0.6,PASS,0.16000000000000003,mean |D| over 28 informative cells = 0.0129 (limit 0.03)
+T2,0.5,PASS,0.25,"2 informative cells with |z| > 3 (limit 3): [(40, 1.35, -4.44), (44, 2.05, 3.13)]"
+T3,0.6,PASS,0.16000000000000003,mean within-cell AUC 0.902 over 28 qualifying informative cells (need >= 8 cells and >= 0.75)

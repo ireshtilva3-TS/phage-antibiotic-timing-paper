@@ -1,0 +1,4 @@
+method,seconds_per_cell,p,note
+parameter-only chain (1000 log-normal draws),187.182292,0.268604,closure 0.6 s + tails 186.6 s; SE from draws 0.0063
+"simulator, tau=0.005, 700 wells (scaled from 20 wells)",425.023413,0.05,0.607 s per well; SE of 700-well estimate about 0.0082
+"simulator, tau=0.00015625, 700 wells (scaled from 20 wells)",8672.797849,0.15,12.390 s per well; SE of 700-well estimate about 0.0135

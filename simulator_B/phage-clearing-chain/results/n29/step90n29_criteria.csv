@@ -1,0 +1,6 @@
+criterion,P,outcome,brier,note
+Q0,0.8,PASS,0.03999999999999998,sim5t=sim5 True; designed wells True; closure checks True; seeds True; failed tails 0.0000 (limit 0.02); informative cells 26 (need >= 15)
+P1,0.6,PASS,0.16000000000000003,arm C mean |diff| over 26 informative cells = 0.0159 (limit 0.04)
+P2,0.4,PASS,0.36,arm C max |diff| = 0.0661 at cid 25 delay 3.5 (limit 0.12)
+P3,0.65,PASS,0.12249999999999998,arm A mean |diff| 0.0437 minus arm C 0.0159 = 0.0278 (need >= 0.01)
+P4,0.55,FAIL,0.30250000000000005,arm B mean |diff| 0.0133 vs arm C 0.0159

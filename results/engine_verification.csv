@@ -1,0 +1,13 @@
+check,recomputed,printed,ok,notebook_output
+"intermediate-exposure sets, seeds 2026 + 77",136.0,136.0,True,"R3 setup: ""intermediate-exposure sets: 136"""
+"intermediate-exposure sets, fresh seed 31415",128.0,128.0,True,R6 rule test sample (128 sets)
+total sets in the survey,350.0,350.0,True,150 + 200
+"fixed-set validation, delay 0 h (4 sets x 16 replicates)",0.5,0.5,True,R3 VALIDATION line
+"fixed-set validation, delay 3 h (4 sets x 16 replicates)",0.98,0.98,True,R3 VALIDATION line
+"median t_c on 0.05 h grid, phi x1",6.33,6.33,True,"proxy check, groupby(""scale"").median()"
+"median t_c on 0.05 h grid, phi x10",2.78,2.78,True,"proxy check, groupby(""scale"").median()"
+"median t_c on 0.05 h grid, phi x100",0.0,0.0,True,"proxy check, groupby(""scale"").median()"
+"Spearman(t_c, first bacterial peak)",0.97,0.97,True,proxy check
+"median (peak - t_c), h",-0.1,-0.1,True,proxy check
+"Table 2 cell: fixed 0 h, phi x3, w = 1, MIC fold 16",0.38,0.38,True,"R6 rule test table, ""fixed 0 h"""
+"Table 2 cell: fixed 0 h, phi x3, w = 0, MIC fold 16",0.3,0.3,True,"R6 rule test table, ""fixed 0 h"""

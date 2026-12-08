@@ -1,0 +1,26 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pip install -e . -e "simulator_B[test]"
+      - name: Simulator A tests, smoke run and paper-number check
+        run: python -m pytest -q
+      - name: Simulator A engine against printed notebook numbers
+        run: python scripts/verify_engine.py
+      - name: Simulator B tests
+        run: cd simulator_B && python -m pytest -q
+      - name: Paper numbers from archived CSVs
+        run: python scripts/check_paper_numbers.py

@@ -1,0 +1,17 @@
+# DESIGN N32 (04 Dec 2026): blind held-out-volume test of the whole chain at m = 1/4 (wild type)
+
+Companion of N31 (m = 1/8). Same chain, same rules; new volume, new seeds, new blind cell selection. Run on Colab (Cell 6-PREP first; step45_predictions.csv in the Drive folder phage_timing_step11; paste step90n32_cell.py).
+
+FINGERPRINTS (printed first by the cell): DESIGN b9fc891d1b8e308f29b0628fb83cafcab157a89c97f2a18e199cd65419b1c096 (first 16: b9fc891d1b8e308f); criteria text sha256 e22cdfa2fd457a45b322795b2ba1eb207404a38b53b9a09dd24e16405c17f54d; cell file step90n32_cell.py 41,387 B sha256 05561c9d6b55298f56c0df9a59a63ab9c1aee320be1ba23c0be493ed3aaea141. 33 cells = 27 main + 6 control, 700 wells each, to 72 h, tau 0.00015625. Smoke fingerprint (3 cells, 30 wells): DESIGN b8ac4b3bdc9546ef.
+
+SEEDS: block 10000000-10009999 (scan 10000000 + 100 ci + 10 j; sim 10006000 + 10 k; draws 10007000 + 10 k and + 5; smoke 10008000 / 10008500; Q0 10009990). Next free block >= 10010000.
+
+SELECTION (no simulated well used): scan32 at m 1/4, 56 conditions, d* = grid delay (0.3-4.5 step 0.3, plus 10 fine at 0.05) with closed-mean clearing closest to 0.5; p_scan from 100 Gaussian + 100 log-normal draws, rule C, offsets -0.10..+0.10 h. Main: p_scan in [0.10, 0.90], <= 3 per condition, <= 30 cells (33 eligible in 11 conditions, 27 kept). Control: 6 cells from conditions without a main cell (delay closest to 0.5 outside the band).
+
+CELL TABLE (cid@delay kind p_scan; B = log-normal arm chosen by rule C): controls 7@2.2 1.000; 12@3.25 0.994 B; 13@2.5 0.990; 15@3.15 0.942; 21@3.0 1.000; 27@3.35 1.000. Main: 3@4.0/4.05/4.1 0.446/0.488/0.481 B; 11@1.85/1.9/1.95 0.252/0.675/0.869; 18@4.1/4.15 0.824/0.836; 19@0.9/0.95 0.674/0.210; 23@3.7/3.75 0.429/0.114; 25@3.6/3.65 0.855/0.795 B; 32@2.95/3.05/3.1 0.308/0.454/0.828; 40@1.3/1.35/1.4 0.347/0.781/0.458; 41@3.25/3.3/3.35 0.715/0.627/0.722 B; 44@1.95/2.0/2.05 0.844/0.829/0.825; 55@0.7 0.109.
+
+CRITERIA (stated before any N32 simulation; no rescoring): Q0 [0.80] code/data checks (sim5t = sim5, >= 15 informative cells, <= 2% failed tails); S1 [0.70] >= 70% of main cells have ybar in [0.05, 0.95]; S2 [0.60] controls: all but <= 1 within |ybar - p_C| <= 0.10 (>= 4 needed); E1 [0.55] mean |E| <= 0.05; E2 [0.50] max |E| <= 0.15; E3 [0.60] |mean E| <= 0.03; T1 [0.65] mean |D| <= 0.03; T2 [0.55] <= 3 cells with |z| > 3; T3 [0.60] mean within-cell AUC >= 0.75 (>= 8 qualifying cells). All nine ~0.08. Informative cell = p_C in [0.05, 0.95]. Full text (with meaning-fixed-in-advance, limits, correlation note) is printed by the cell and saved in step90n32_cell.py as PREDICTION.
+
+DISCLOSED BEFORE RUN: all of N8-N30 incl. m 1/8, 1/4, 1 simulations of conditions 19 and 41 (both have cells here); the N31 design and its scan (predictions only); N31 smoke look (cid 3: chain 0.21 / 0.76, 30 wells 0.53 / 0.77 at 3.85 / 4.0 h at m 1/8); N31 progress lines and its 4 h state fingerprint (no N31 outcome); the N32 scan. Scan used a 12 s closure budget per call (cell uses 120 s). N32 smoke look (3 cells, 30 wells, 10 draws, seeds 10008000+; Q0 fails there by design, only 2 informative cells): cid 3 @4.0 h chain 0.38 vs 30 wells 0.50; cid 3 @4.05 h chain 0.45 vs 30 wells 0.27 (SE about 0.09); cid 7 control 1.00 vs 1.00; so a hint of over-prediction at 4.05 h and none of a pattern; STATE fingerprint of smoke 1f35230c9da53978.
+
+SCALE: about 5-6 h on Colab (N30 took 4.7 h for 26 cells), resumable (rerun the cell).
