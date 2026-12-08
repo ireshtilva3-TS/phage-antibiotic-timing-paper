@@ -20,8 +20,7 @@ the code behind each number.
 | Parameter sets | 350 draws (seeds 2026 and 77) plus a fresh independent draw (seed 31415) | named scenarios |
 | Code here | `src/phage_survey/` (packaged, tested) | `simulator_B/` (the `phagetiming` package v1.2.2) and `simulator_B/phage-clearing-chain/` |
 
-**The two simulators were never linked.** The extinction law was not run on Simulator A's 350 parameter
-sets. The paper says so; so does this repository.
+**The two simulators are separate implementations of one four-type model, not one pipeline.** The extinction law was rebuilt for Simulator A and tested on its parameter sets as a pre-specified link test (Result 13; criteria in `docs/PREREG_law_on_simulator_A.md`, fixed before the run). On the fresh sample it met 5 of its 6 scored criteria and missed one, the regret criterion C5; on the original sample it met all 6. The test is model against model only; no laboratory data are involved.
 
 ## Quick start
 

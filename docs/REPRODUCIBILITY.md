@@ -96,8 +96,7 @@ the steps above.
 * The Simulator A single-set scans (Results 1–2, Fig 2) exist only as notebook code and printed output.
 * The Simulator B notebook-era analyses (steps 78–90, Results 9, 10, 12) exist only as archived code and output.
 * The N31 per-cell table.
-* The extinction law has **not** been run on Simulator A's 350 parameter sets. This is the main open
-  computational check and is stated as such in the paper.
+* The extinction law's link test on Simulator A (Result 13) is reproducible from the files listed above, but it is model against model only; no laboratory data exist. The law did not meet all pre-specified criteria on the fresh sample (C5 not met), and it is pessimistic at early delays. The remaining open check is laboratory validation, which this repository cannot provide.
 
 ## Seeds and determinism
 
